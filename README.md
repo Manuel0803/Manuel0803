@@ -19,8 +19,9 @@ I enjoy working across the full development process: understanding requirements,
 
 Currently, I'm strengthening my skills in:
 
-- JavaScript and TypeScript
-- React
+- Node.js
+- Python
+- Java
 
 ## Main Tech Stack
 
