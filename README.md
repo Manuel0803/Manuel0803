@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Manuel Lautaro Visñuk</h1>
 
 <p align="center">
-  Full Stack Developer Jr. | Programming student at UTN FRRe | Argentina
+  Java Backend Developer | Programming Student at UTN FRRe | Argentina
 </p>
 
 <p align="center">
@@ -13,43 +13,65 @@
 
 ## About me
 
-I'm a programming student at **UTN - Facultad Regional Resistencia (FRRe)** and a Full Stack Developer Jr. focused on building practical, maintainable and user-oriented web applications.
+I'm a programming student at **UTN - Facultad Regional Resistencia (FRRe)** with a strong focus on backend development and a particular interest in building robust, maintainable and scalable software.
 
-I enjoy working across the full development process: understanding requirements, designing interfaces, building backend logic, connecting databases and deploying real projects.
+I'm also a co-founder of **Chacú.IO**, where we develop websites, applications and custom software solutions for businesses and entrepreneurs. Through this experience, I participate in real-world projects, from requirements analysis and system design to implementation and deployment.
 
-Currently, I'm strengthening my skills in:
+My main focus is **Java backend development**, working with Java, Spring Boot, PostgreSQL and Git. I'm interested in software architecture, clean code, REST APIs, database design and applying good development practices to build reliable systems.
 
-- Node.js
-- Python
-- Java
+Although backend is my primary focus, I also have experience with **JavaScript, TypeScript, React and Next.js**, which allows me to contribute to the frontend and work across the full application stack when required.
+
+I'm currently looking for opportunities to grow as a **Java Backend Developer**, contribute to challenging projects and continue strengthening my skills through real-world software development.
+
+## Backend Focus
+
+* Java
+* Spring Boot
+* Spring Security
+* REST APIs
+* JPA / Hibernate
+* PostgreSQL
+* Database Design
+* Authentication & Authorization
+* Clean Code & Maintainable Architecture
+* Git
 
 ## Main Tech Stack
 
-### Frontend
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8)
-
 ### Backend
-![Node.js](https://img.shields.io/badge/Node.js-1F2937?style=for-the-badge&logo=node.js&logoColor=5FA04E)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge\&logo=springsecurity\&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge\&logo=hibernate\&logoColor=white)
 
 ### Databases
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-4169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Deployment / Hosting
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1.svg?style=for-the-badge\&logo=postgresql\&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge\&logo=mysql\&logoColor=white)
+
+### Frontend
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?style=for-the-badge\&logo=typescript\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge\&logo=tailwind-css\&logoColor=38BDF8)
+
+### Tools & Deployment
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge\&logo=apachemaven\&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000.svg?style=for-the-badge\&logo=vercel\&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-000000.svg?style=for-the-badge\&logo=netlify\&logoColor=#00C7B7)
 
 ## Featured Projects
 
-| Project | Description | Tech Stack | Links |
-|---|---|---|---|
-| Vivir Plenamente | Web platform focused on accessibility, clear navigation and dynamic content for older adults. | Astro, React, TypeScript, JavaScript | [Demo](https://www.vivirplenamente.com.ar/) · [Code](https://github.com/Manuel0803/vp-backend) |
-| Wedding Invitation Website | Digital wedding invitation with attendance confirmation, event details, calendar integration and music suggestions. | React, Vite, JavaScript, SheetDB, Figma | [Demo](https://paoydani.netlify.app/) · [Code](https://github.com/Manuel0803/WEB_casamiento_PD) |
-| Pulso Digital | Robotics news portal with users, CRUD operations, comments and content filtering. | Python, Django, MySQL, Tailwind CSS | [Demo](https://pulsodigital.pythonanywhere.com/) · [Code](https://github.com/juampibolanio/pulso-digital-website) |
+| Project                    | Description                                                                                                           | Tech Stack                              | Links                                            |                                                                
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------- | --------------------------------------- | -------------------------------------------------|
+| Vivir Plenamente           | Web platform focused on accessibility, clear navigation and dynamic content for older adults.                         | Astro, React, TypeScript, JavaScript    | [Demo](https://www.vivirplenamente.com.ar/)      |
+| Pulso Digital              | Robotics news portal with users, CRUD operations, comments and content filtering.                                     | Python, Django, MySQL, Tailwind CSS     | [Demo](https://pulsodigital.pythonanywhere.com/) | 
+| Wedding Invitation Website | Digital wedding invitation with attendance confirmation, event details, calendar integration and music suggestions.   | React, Vite, JavaScript, SheetDB, Figma | [Demo](https://paoydani.netlify.app/)            |
+
