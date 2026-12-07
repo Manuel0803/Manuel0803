@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Manuel Lautaro Visñuk</h1>
 
 <p align="center">
-  Java Backend Developer | Programming Student at UTN FRRe | Argentina
+  University Programming Technician | Systems, SQL & Software Backend Development | Argentina
 </p>
 
 <p align="center">
@@ -13,15 +13,13 @@
 
 ## About me
 
-I'm a programming student at **UTN - Facultad Regional Resistencia (FRRe)** with a strong focus on backend development and a particular interest in building robust, maintainable and scalable software.
+University Programming Technician (UTN FRRe).
 
-I'm also a co-founder of **Chacú.IO**, where we develop websites, applications and custom software solutions for businesses and entrepreneurs. Through this experience, I participate in real-world projects, from requirements analysis and system design to implementation and deployment.
+Software & Systems Developer working with SQL (PostgreSQL, MySQL), Java, Spring Boot and TypeScript.
 
-My main focus is **Java backend development**, working with Java, Spring Boot, PostgreSQL and Git. I'm interested in software architecture, clean code, REST APIs, database design and applying good development practices to build reliable systems.
+ Co-founder at Chacú.IO, building web apps and custom management systems like ChacuGym.
 
-Although backend is my primary focus, I also have experience with **JavaScript, TypeScript, React and Next.js**, allowing me to contribute to frontend development when needed.
-
-I'm currently looking for opportunities to grow as a **Java Backend Developer**, contribute to challenging projects and continue strengthening my skills through real-world software development.
+🇦🇷 Based in Resistencia, Chaco, Argentina.
 
 ## Main Tech Stack
 
